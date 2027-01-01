@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:42:23.465Z",
+  "generated_at": "2027-01-01T23:48:02.289Z",
   "items": {
     "math:165": {
       "kind": "math",
@@ -11,6 +11,19 @@
       "path": "math/0165-floating-point-formats-exponent-mantissa-range-and-resolution",
       "first_solved_at": "2027-01-01T21:42:22.966Z",
       "last_pushed_at": "2027-01-01T21:42:22.966Z"
+    },
+    "intuition:one-outlier-ruins-it": {
+      "kind": "intuition",
+      "id": "one-outlier-ruins-it",
+      "title": "One outlier ruins it",
+      "difficulty": "easy",
+      "category": "Graphs, noise and speed",
+      "url": "https://www.deep-ml.com/intuition/one-outlier-ruins-it",
+      "path": "intuition/one-outlier-ruins-it-one-outlier-ruins-it",
+      "first_solved_at": "2027-01-01T23:48:01.608Z",
+      "last_pushed_at": "2027-01-01T23:48:01.608Z",
+      "language": "python",
+      "lines": 29
     }
   }
 }

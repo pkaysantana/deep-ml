@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**1** solved · 0 problems · 0 labs · 1 math · 0 intuition
+**2** solved · 0 problems · 0 labs · 1 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Floating-Point Formats: Exponent, Mantissa, Range and Resolution](https://www.deep-ml.com/math-problems/165) | medium | 2027-01-01 | [solution](math/0165-floating-point-formats-exponent-mantissa-range-and-resolution) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [One outlier ruins it](https://www.deep-ml.com/intuition/one-outlier-ruins-it) | easy | 2027-01-01 | [solution](intuition/one-outlier-ruins-it-one-outlier-ruins-it) |
 
 ---
 
